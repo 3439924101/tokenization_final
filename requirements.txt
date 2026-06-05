@@ -1,0 +1,6 @@
+jieba
+tqdm
+torch
+transformers
+peft
+python-docx

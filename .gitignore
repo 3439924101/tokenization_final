@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Ignore compatibility copies left from the local workspace layout.
+/01_max_matching/max_matching.py
+/01_max_matching/results_max_matching_filtered*.json
+/02_hmm/hmm_segmenter.py
+/02_hmm/results_hmm_filtered*.json
+/03_llm/evaluate_*.py
+/03_llm/results_llm_*.json
+/03_llm/notes/
+
+# Local render/debug outputs are not part of the submitted experiment.
+/paper_render_check/

@@ -1,0 +1,75 @@
+{
+  "dataset": {
+    "source": "filtered news corpus built from cleaned_news_corpus.txt",
+    "raw_rows": 587,
+    "filtered_rows": 246,
+    "average_length": 79.0,
+    "gold_standard": "jieba accurate mode"
+  },
+  "filtered_news_results": {
+    "fmm": {
+      "precision": 0.6671,
+      "recall": 0.806,
+      "f1": 0.7288,
+      "speed_sent_per_sec": 18762.6
+    },
+    "rmm": {
+      "precision": 0.6668,
+      "recall": 0.8054,
+      "f1": 0.7284,
+      "speed_sent_per_sec": 22120.9
+    },
+    "bmm": {
+      "precision": 0.6674,
+      "recall": 0.8059,
+      "f1": 0.729,
+      "speed_sent_per_sec": 10042.7
+    },
+    "hmm": {
+      "precision": 0.7407,
+      "recall": 0.7795,
+      "f1": 0.7588,
+      "speed_sent_per_sec": 3359.8
+    },
+    "llm_zero_shot": {
+      "precision": 0.3637,
+      "recall": 0.324,
+      "f1": 0.3373,
+      "speed_sent_per_sec": 0.305
+    },
+    "llm_few_shot": {
+      "precision": 0.612,
+      "recall": 0.5815,
+      "f1": 0.595,
+      "speed_sent_per_sec": 0.236
+    },
+    "llm_finetuned_fixed": {
+      "precision": 0.6083,
+      "recall": 0.6449,
+      "f1": 0.6251,
+      "speed_sent_per_sec": 0.241
+    }
+  },
+  "bpe_filtered_news_results": {
+    "vocab_1000": {
+      "actual_vocab": 1547,
+      "merges": 0,
+      "avg_token_density": 0.923
+    },
+    "vocab_2000": {
+      "actual_vocab": 2000,
+      "merges": 453,
+      "avg_token_density": 1.241
+    },
+    "vocab_3000": {
+      "actual_vocab": 3000,
+      "merges": 1453,
+      "avg_token_density": 1.823
+    },
+    "vocab_5000": {
+      "actual_vocab": 3536,
+      "merges": 1989,
+      "avg_token_density": 1.823
+    }
+  }
+}

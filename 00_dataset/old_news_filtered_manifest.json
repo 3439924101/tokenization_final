@@ -1,0 +1,22 @@
+{
+  "source": "filtered subset of original cleaned_news_corpus.txt",
+  "raw_sentences": 587,
+  "filtered_sentences": 246,
+  "min_length": 48,
+  "max_length": 110,
+  "avg_length": 79.0,
+  "filter_rules": {
+    "min_len": 35,
+    "max_len": 110,
+    "min_chinese_ratio": 0.82,
+    "max_digit_ratio": 0.1,
+    "blocked_patterns": [
+      "责任编辑",
+      "点击进入专题",
+      "图片新闻",
+      "新媒体实验室",
+      "朋友圈47",
+      "来源："
+    ]
+  }
+}

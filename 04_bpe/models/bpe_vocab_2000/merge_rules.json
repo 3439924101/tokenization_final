@@ -1,0 +1,4079 @@
+[
+  {
+    "pair": [
+      "伊",
+      "朗"
+    ],
+    "token": "伊朗",
+    "frequency": 98,
+    "step": 1
+  },
+  {
+    "pair": [
+      "美",
+      "国"
+    ],
+    "token": "美国",
+    "frequency": 70,
+    "step": 2
+  },
+  {
+    "pair": [
+      "公",
+      "司"
+    ],
+    "token": "公司",
+    "frequency": 53,
+    "step": 3
+  },
+  {
+    "pair": [
+      "市",
+      "场"
+    ],
+    "token": "市场",
+    "frequency": 47,
+    "step": 4
+  },
+  {
+    "pair": [
+      "银",
+      "行"
+    ],
+    "token": "银行",
+    "frequency": 42,
+    "step": 5
+  },
+  {
+    "pair": [
+      "技",
+      "术"
+    ],
+    "token": "技术",
+    "frequency": 34,
+    "step": 6
+  },
+  {
+    "pair": [
+      "2",
+      "0"
+    ],
+    "token": "20",
+    "frequency": 32,
+    "step": 7
+  },
+  {
+    "pair": [
+      "表",
+      "示"
+    ],
+    "token": "表示",
+    "frequency": 30,
+    "step": 8
+  },
+  {
+    "pair": [
+      "以",
+      "色"
+    ],
+    "token": "以色",
+    "frequency": 30,
+    "step": 9
+  },
+  {
+    "pair": [
+      "以色",
+      "列"
+    ],
+    "token": "以色列",
+    "frequency": 30,
+    "step": 10
+  },
+  {
+    "pair": [
+      "海",
+      "峡"
+    ],
+    "token": "海峡",
+    "frequency": 26,
+    "step": 11
+  },
+  {
+    "pair": [
+      "投",
+      "资"
+    ],
+    "token": "投资",
+    "frequency": 24,
+    "step": 12
+  },
+  {
+    "pair": [
+      "中",
+      "东"
+    ],
+    "token": "中东",
+    "frequency": 22,
+    "step": 13
+  },
+  {
+    "pair": [
+      "方",
+      "面"
+    ],
+    "token": "方面",
+    "frequency": 22,
+    "step": 14
+  },
+  {
+    "pair": [
+      "价",
+      "格"
+    ],
+    "token": "价格",
+    "frequency": 21,
+    "step": 15
+  },
+  {
+    "pair": [
+      "同",
+      "时"
+    ],
+    "token": "同时",
+    "frequency": 21,
+    "step": 16
+  },
+  {
+    "pair": [
+      "霍",
+      "尔"
+    ],
+    "token": "霍尔",
+    "frequency": 20,
+    "step": 17
+  },
+  {
+    "pair": [
+      "霍尔",
+      "木"
+    ],
+    "token": "霍尔木",
+    "frequency": 20,
+    "step": 18
+  },
+  {
+    "pair": [
+      "霍尔木",
+      "兹"
+    ],
+    "token": "霍尔木兹",
+    "frequency": 20,
+    "step": 19
+  },
+  {
+    "pair": [
+      "霍尔木兹",
+      "海峡"
+    ],
+    "token": "霍尔木兹海峡",
+    "frequency": 20,
+    "step": 20
+  },
+  {
+    "pair": [
+      "产",
+      "品"
+    ],
+    "token": "产品",
+    "frequency": 20,
+    "step": 21
+  },
+  {
+    "pair": [
+      "全",
+      "球"
+    ],
+    "token": "全球",
+    "frequency": 19,
+    "step": 22
+  },
+  {
+    "pair": [
+      "能",
+      "源"
+    ],
+    "token": "能源",
+    "frequency": 19,
+    "step": 23
+  },
+  {
+    "pair": [
+      "袭",
+      "击"
+    ],
+    "token": "袭击",
+    "frequency": 19,
+    "step": 24
+  },
+  {
+    "pair": [
+      "导",
+      "弹"
+    ],
+    "token": "导弹",
+    "frequency": 19,
+    "step": 25
+  },
+  {
+    "pair": [
+      "国",
+      "家"
+    ],
+    "token": "国家",
+    "frequency": 18,
+    "step": 26
+  },
+  {
+    "pair": [
+      "军",
+      "事"
+    ],
+    "token": "军事",
+    "frequency": 18,
+    "step": 27
+  },
+  {
+    "pair": [
+      "打",
+      "击"
+    ],
+    "token": "打击",
+    "frequency": 18,
+    "step": 28
+  },
+  {
+    "pair": [
+      "特",
+      "朗"
+    ],
+    "token": "特朗",
+    "frequency": 18,
+    "step": 29
+  },
+  {
+    "pair": [
+      "特朗",
+      "普"
+    ],
+    "token": "特朗普",
+    "frequency": 18,
+    "step": 30
+  },
+  {
+    "pair": [
+      "行",
+      "业"
+    ],
+    "token": "行业",
+    "frequency": 18,
+    "step": 31
+  },
+  {
+    "pair": [
+      "影",
+      "响"
+    ],
+    "token": "影响",
+    "frequency": 17,
+    "step": 32
+  },
+  {
+    "pair": [
+      "行",
+      "动"
+    ],
+    "token": "行动",
+    "frequency": 17,
+    "step": 33
+  },
+  {
+    "pair": [
+      "服",
+      "务"
+    ],
+    "token": "服务",
+    "frequency": 17,
+    "step": 34
+  },
+  {
+    "pair": [
+      "黄",
+      "金"
+    ],
+    "token": "黄金",
+    "frequency": 16,
+    "step": 35
+  },
+  {
+    "pair": [
+      "风",
+      "险"
+    ],
+    "token": "风险",
+    "frequency": 16,
+    "step": 36
+  },
+  {
+    "pair": [
+      "企",
+      "业"
+    ],
+    "token": "企业",
+    "frequency": 16,
+    "step": 37
+  },
+  {
+    "pair": [
+      "产",
+      "业"
+    ],
+    "token": "产业",
+    "frequency": 16,
+    "step": 38
+  },
+  {
+    "pair": [
+      "股",
+      "份"
+    ],
+    "token": "股份",
+    "frequency": 16,
+    "step": 39
+  },
+  {
+    "pair": [
+      "蔡",
+      "华"
+    ],
+    "token": "蔡华",
+    "frequency": 16,
+    "step": 40
+  },
+  {
+    "pair": [
+      "蔡华",
+      "波"
+    ],
+    "token": "蔡华波",
+    "frequency": 16,
+    "step": 41
+  },
+  {
+    "pair": [
+      "A",
+      "p"
+    ],
+    "token": "Ap",
+    "frequency": 16,
+    "step": 42
+  },
+  {
+    "pair": [
+      "Ap",
+      "p"
+    ],
+    "token": "App",
+    "frequency": 16,
+    "step": 43
+  },
+  {
+    "pair": [
+      "国",
+      "际"
+    ],
+    "token": "国际",
+    "frequency": 15,
+    "step": 44
+  },
+  {
+    "pair": [
+      "经",
+      "济"
+    ],
+    "token": "经济",
+    "frequency": 15,
+    "step": 45
+  },
+  {
+    "pair": [
+      "没",
+      "有"
+    ],
+    "token": "没有",
+    "frequency": 15,
+    "step": 46
+  },
+  {
+    "pair": [
+      "以",
+      "及"
+    ],
+    "token": "以及",
+    "frequency": 15,
+    "step": 47
+  },
+  {
+    "pair": [
+      "来",
+      "的"
+    ],
+    "token": "来的",
+    "frequency": 15,
+    "step": 48
+  },
+  {
+    "pair": [
+      "发",
+      "展"
+    ],
+    "token": "发展",
+    "frequency": 15,
+    "step": 49
+  },
+  {
+    "pair": [
+      "印",
+      "度"
+    ],
+    "token": "印度",
+    "frequency": 15,
+    "step": 50
+  },
+  {
+    "pair": [
+      "核",
+      "心"
+    ],
+    "token": "核心",
+    "frequency": 15,
+    "step": 51
+  },
+  {
+    "pair": [
+      "海",
+      "洋"
+    ],
+    "token": "海洋",
+    "frequency": 15,
+    "step": 52
+  },
+  {
+    "pair": [
+      "成",
+      "为"
+    ],
+    "token": "成为",
+    "frequency": 14,
+    "step": 53
+  },
+  {
+    "pair": [
+      "设",
+      "施"
+    ],
+    "token": "设施",
+    "frequency": 14,
+    "step": 54
+  },
+  {
+    "pair": [
+      "时",
+      "间"
+    ],
+    "token": "时间",
+    "frequency": 14,
+    "step": 55
+  },
+  {
+    "pair": [
+      "投资",
+      "者"
+    ],
+    "token": "投资者",
+    "frequency": 14,
+    "step": 56
+  },
+  {
+    "pair": [
+      "资",
+      "产"
+    ],
+    "token": "资产",
+    "frequency": 14,
+    "step": 57
+  },
+  {
+    "pair": [
+      "情",
+      "况"
+    ],
+    "token": "情况",
+    "frequency": 14,
+    "step": 58
+  },
+  {
+    "pair": [
+      "需",
+      "求"
+    ],
+    "token": "需求",
+    "frequency": 14,
+    "step": 59
+  },
+  {
+    "pair": [
+      "业",
+      "务"
+    ],
+    "token": "业务",
+    "frequency": 14,
+    "step": 60
+  },
+  {
+    "pair": [
+      "改",
+      "革"
+    ],
+    "token": "改革",
+    "frequency": 14,
+    "step": 61
+  },
+  {
+    "pair": [
+      "金",
+      "融"
+    ],
+    "token": "金融",
+    "frequency": 14,
+    "step": 62
+  },
+  {
+    "pair": [
+      "2",
+      "1"
+    ],
+    "token": "21",
+    "frequency": 13,
+    "step": 63
+  },
+  {
+    "pair": [
+      "3",
+      "月"
+    ],
+    "token": "3月",
+    "frequency": 13,
+    "step": 64
+  },
+  {
+    "pair": [
+      "联",
+      "合"
+    ],
+    "token": "联合",
+    "frequency": 13,
+    "step": 65
+  },
+  {
+    "pair": [
+      "美",
+      "以"
+    ],
+    "token": "美以",
+    "frequency": 13,
+    "step": 66
+  },
+  {
+    "pair": [
+      "我",
+      "们"
+    ],
+    "token": "我们",
+    "frequency": 13,
+    "step": 67
+  },
+  {
+    "pair": [
+      "支",
+      "持"
+    ],
+    "token": "支持",
+    "frequency": 13,
+    "step": 68
+  },
+  {
+    "pair": [
+      "持",
+      "续"
+    ],
+    "token": "持续",
+    "frequency": 13,
+    "step": 69
+  },
+  {
+    "pair": [
+      "资",
+      "金"
+    ],
+    "token": "资金",
+    "frequency": 13,
+    "step": 70
+  },
+  {
+    "pair": [
+      "短",
+      "期"
+    ],
+    "token": "短期",
+    "frequency": 13,
+    "step": 71
+  },
+  {
+    "pair": [
+      "长",
+      "期"
+    ],
+    "token": "长期",
+    "frequency": 13,
+    "step": 72
+  },
+  {
+    "pair": [
+      "江",
+      "波"
+    ],
+    "token": "江波",
+    "frequency": 13,
+    "step": 73
+  },
+  {
+    "pair": [
+      "江波",
+      "龙"
+    ],
+    "token": "江波龙",
+    "frequency": 13,
+    "step": 74
+  },
+  {
+    "pair": [
+      "大",
+      "银行"
+    ],
+    "token": "大银行",
+    "frequency": 13,
+    "step": 75
+  },
+  {
+    "pair": [
+      "石",
+      "油"
+    ],
+    "token": "石油",
+    "frequency": 12,
+    "step": 76
+  },
+  {
+    "pair": [
+      "冲",
+      "突"
+    ],
+    "token": "冲突",
+    "frequency": 12,
+    "step": 77
+  },
+  {
+    "pair": [
+      "认",
+      "为"
+    ],
+    "token": "认为",
+    "frequency": 12,
+    "step": 78
+  },
+  {
+    "pair": [
+      "伊朗",
+      "的"
+    ],
+    "token": "伊朗的",
+    "frequency": 12,
+    "step": 79
+  },
+  {
+    "pair": [
+      "安",
+      "全"
+    ],
+    "token": "安全",
+    "frequency": 12,
+    "step": 80
+  },
+  {
+    "pair": [
+      "作",
+      "为"
+    ],
+    "token": "作为",
+    "frequency": 12,
+    "step": 81
+  },
+  {
+    "pair": [
+      "目",
+      "前"
+    ],
+    "token": "目前",
+    "frequency": 12,
+    "step": 82
+  },
+  {
+    "pair": [
+      "0",
+      "0"
+    ],
+    "token": "00",
+    "frequency": 12,
+    "step": 83
+  },
+  {
+    "pair": [
+      "提",
+      "供"
+    ],
+    "token": "提供",
+    "frequency": 12,
+    "step": 84
+  },
+  {
+    "pair": [
+      "原",
+      "油"
+    ],
+    "token": "原油",
+    "frequency": 12,
+    "step": 85
+  },
+  {
+    "pair": [
+      "通",
+      "过"
+    ],
+    "token": "通过",
+    "frequency": 12,
+    "step": 86
+  },
+  {
+    "pair": [
+      "20",
+      "2"
+    ],
+    "token": "202",
+    "frequency": 12,
+    "step": 87
+  },
+  {
+    "pair": [
+      "目",
+      "标"
+    ],
+    "token": "目标",
+    "frequency": 12,
+    "step": 88
+  },
+  {
+    "pair": [
+      "显",
+      "示"
+    ],
+    "token": "显示",
+    "frequency": 12,
+    "step": 89
+  },
+  {
+    "pair": [
+      "一",
+      "个"
+    ],
+    "token": "一个",
+    "frequency": 12,
+    "step": 90
+  },
+  {
+    "pair": [
+      "工",
+      "作"
+    ],
+    "token": "工作",
+    "frequency": 12,
+    "step": 91
+  },
+  {
+    "pair": [
+      "是",
+      "否"
+    ],
+    "token": "是否",
+    "frequency": 12,
+    "step": 92
+  },
+  {
+    "pair": [
+      "新",
+      "技术"
+    ],
+    "token": "新技术",
+    "frequency": 12,
+    "step": 93
+  },
+  {
+    "pair": [
+      "客",
+      "服"
+    ],
+    "token": "客服",
+    "frequency": 12,
+    "step": 94
+  },
+  {
+    "pair": [
+      "这",
+      "一"
+    ],
+    "token": "这一",
+    "frequency": 11,
+    "step": 95
+  },
+  {
+    "pair": [
+      "如",
+      "果"
+    ],
+    "token": "如果",
+    "frequency": 11,
+    "step": 96
+  },
+  {
+    "pair": [
+      "消",
+      "息"
+    ],
+    "token": "消息",
+    "frequency": 11,
+    "step": 97
+  },
+  {
+    "pair": [
+      "社",
+      "会"
+    ],
+    "token": "社会",
+    "frequency": 11,
+    "step": 98
+  },
+  {
+    "pair": [
+      "当",
+      "前"
+    ],
+    "token": "当前",
+    "frequency": 11,
+    "step": 99
+  },
+  {
+    "pair": [
+      "美",
+      "军"
+    ],
+    "token": "美军",
+    "frequency": 11,
+    "step": 100
+  },
+  {
+    "pair": [
+      "地",
+      "区"
+    ],
+    "token": "地区",
+    "frequency": 11,
+    "step": 101
+  },
+  {
+    "pair": [
+      "控",
+      "制"
+    ],
+    "token": "控制",
+    "frequency": 11,
+    "step": 102
+  },
+  {
+    "pair": [
+      "进",
+      "行"
+    ],
+    "token": "进行",
+    "frequency": 11,
+    "step": 103
+  },
+  {
+    "pair": [
+      "交",
+      "易"
+    ],
+    "token": "交易",
+    "frequency": 11,
+    "step": 104
+  },
+  {
+    "pair": [
+      "成",
+      "本"
+    ],
+    "token": "成本",
+    "frequency": 11,
+    "step": 105
+  },
+  {
+    "pair": [
+      "相",
+      "关"
+    ],
+    "token": "相关",
+    "frequency": 11,
+    "step": 106
+  },
+  {
+    "pair": [
+      "问",
+      "题"
+    ],
+    "token": "问题",
+    "frequency": 11,
+    "step": 107
+  },
+  {
+    "pair": [
+      "上",
+      "市"
+    ],
+    "token": "上市",
+    "frequency": 11,
+    "step": 108
+  },
+  {
+    "pair": [
+      "建",
+      "设"
+    ],
+    "token": "建设",
+    "frequency": 11,
+    "step": 109
+  },
+  {
+    "pair": [
+      "品",
+      "牌"
+    ],
+    "token": "品牌",
+    "frequency": 11,
+    "step": 110
+  },
+  {
+    "pair": [
+      "甘",
+      "肃"
+    ],
+    "token": "甘肃",
+    "frequency": 11,
+    "step": 111
+  },
+  {
+    "pair": [
+      "农",
+      "商"
+    ],
+    "token": "农商",
+    "frequency": 11,
+    "step": 112
+  },
+  {
+    "pair": [
+      "光",
+      "大银行"
+    ],
+    "token": "光大银行",
+    "frequency": 11,
+    "step": 113
+  },
+  {
+    "pair": [
+      "声",
+      "明"
+    ],
+    "token": "声明",
+    "frequency": 10,
+    "step": 114
+  },
+  {
+    "pair": [
+      "正",
+      "在"
+    ],
+    "token": "正在",
+    "frequency": 10,
+    "step": 115
+  },
+  {
+    "pair": [
+      "21",
+      "日"
+    ],
+    "token": "21日",
+    "frequency": 10,
+    "step": 116
+  },
+  {
+    "pair": [
+      "阿",
+      "拉"
+    ],
+    "token": "阿拉",
+    "frequency": 10,
+    "step": 117
+  },
+  {
+    "pair": [
+      "能",
+      "力"
+    ],
+    "token": "能力",
+    "frequency": 10,
+    "step": 118
+  },
+  {
+    "pair": [
+      "20",
+      "日"
+    ],
+    "token": "20日",
+    "frequency": 10,
+    "step": 119
+  },
+  {
+    "pair": [
+      "披",
+      "露"
+    ],
+    "token": "披露",
+    "frequency": 10,
+    "step": 120
+  },
+  {
+    "pair": [
+      "最",
+      "大"
+    ],
+    "token": "最大",
+    "frequency": 10,
+    "step": 121
+  },
+  {
+    "pair": [
+      "战",
+      "争"
+    ],
+    "token": "战争",
+    "frequency": 10,
+    "step": 122
+  },
+  {
+    "pair": [
+      "可",
+      "能"
+    ],
+    "token": "可能",
+    "frequency": 10,
+    "step": 123
+  },
+  {
+    "pair": [
+      "推",
+      "进"
+    ],
+    "token": "推进",
+    "frequency": 10,
+    "step": 124
+  },
+  {
+    "pair": [
+      "南",
+      "部"
+    ],
+    "token": "南部",
+    "frequency": 10,
+    "step": 125
+  },
+  {
+    "pair": [
+      "往",
+      "往"
+    ],
+    "token": "往往",
+    "frequency": 10,
+    "step": 126
+  },
+  {
+    "pair": [
+      "地",
+      "缘"
+    ],
+    "token": "地缘",
+    "frequency": 10,
+    "step": 127
+  },
+  {
+    "pair": [
+      "重",
+      "要"
+    ],
+    "token": "重要",
+    "frequency": 10,
+    "step": 128
+  },
+  {
+    "pair": [
+      "实",
+      "现"
+    ],
+    "token": "实现",
+    "frequency": 10,
+    "step": 129
+  },
+  {
+    "pair": [
+      "可",
+      "以"
+    ],
+    "token": "可以",
+    "frequency": 10,
+    "step": 130
+  },
+  {
+    "pair": [
+      "有",
+      "限"
+    ],
+    "token": "有限",
+    "frequency": 10,
+    "step": 131
+  },
+  {
+    "pair": [
+      "改",
+      "变"
+    ],
+    "token": "改变",
+    "frequency": 10,
+    "step": 132
+  },
+  {
+    "pair": [
+      "客",
+      "户"
+    ],
+    "token": "客户",
+    "frequency": 10,
+    "step": 133
+  },
+  {
+    "pair": [
+      "时",
+      "代"
+    ],
+    "token": "时代",
+    "frequency": 10,
+    "step": 134
+  },
+  {
+    "pair": [
+      "存",
+      "储"
+    ],
+    "token": "存储",
+    "frequency": 10,
+    "step": 135
+  },
+  {
+    "pair": [
+      "璞",
+      "泰"
+    ],
+    "token": "璞泰",
+    "frequency": 10,
+    "step": 136
+  },
+  {
+    "pair": [
+      "本",
+      "轮"
+    ],
+    "token": "本轮",
+    "frequency": 9,
+    "step": 137
+  },
+  {
+    "pair": [
+      "发",
+      "布"
+    ],
+    "token": "发布",
+    "frequency": 9,
+    "step": 138
+  },
+  {
+    "pair": [
+      "系",
+      "统"
+    ],
+    "token": "系统",
+    "frequency": 9,
+    "step": 139
+  },
+  {
+    "pair": [
+      "他",
+      "们"
+    ],
+    "token": "他们",
+    "frequency": 9,
+    "step": 140
+  },
+  {
+    "pair": [
+      "当",
+      "地"
+    ],
+    "token": "当地",
+    "frequency": 9,
+    "step": 141
+  },
+  {
+    "pair": [
+      "媒",
+      "体"
+    ],
+    "token": "媒体",
+    "frequency": 9,
+    "step": 142
+  },
+  {
+    "pair": [
+      "霍尔木兹海峡",
+      "的"
+    ],
+    "token": "霍尔木兹海峡的",
+    "frequency": 9,
+    "step": 143
+  },
+  {
+    "pair": [
+      "供",
+      "应"
+    ],
+    "token": "供应",
+    "frequency": 9,
+    "step": 144
+  },
+  {
+    "pair": [
+      "基",
+      "地"
+    ],
+    "token": "基地",
+    "frequency": 9,
+    "step": 145
+  },
+  {
+    "pair": [
+      "解",
+      "决"
+    ],
+    "token": "解决",
+    "frequency": 9,
+    "step": 146
+  },
+  {
+    "pair": [
+      "股",
+      "东"
+    ],
+    "token": "股东",
+    "frequency": 9,
+    "step": 147
+  },
+  {
+    "pair": [
+      "存",
+      "在"
+    ],
+    "token": "存在",
+    "frequency": 9,
+    "step": 148
+  },
+  {
+    "pair": [
+      "对",
+      "伊朗"
+    ],
+    "token": "对伊朗",
+    "frequency": 9,
+    "step": 149
+  },
+  {
+    "pair": [
+      "也",
+      "是"
+    ],
+    "token": "也是",
+    "frequency": 9,
+    "step": 150
+  },
+  {
+    "pair": [
+      "分",
+      "析"
+    ],
+    "token": "分析",
+    "frequency": 9,
+    "step": 151
+  },
+  {
+    "pair": [
+      "以",
+      "军"
+    ],
+    "token": "以军",
+    "frequency": 9,
+    "step": 152
+  },
+  {
+    "pair": [
+      "部",
+      "分"
+    ],
+    "token": "部分",
+    "frequency": 9,
+    "step": 153
+  },
+  {
+    "pair": [
+      "截",
+      "至"
+    ],
+    "token": "截至",
+    "frequency": 9,
+    "step": 154
+  },
+  {
+    "pair": [
+      "管",
+      "理"
+    ],
+    "token": "管理",
+    "frequency": 9,
+    "step": 155
+  },
+  {
+    "pair": [
+      "板",
+      "块"
+    ],
+    "token": "板块",
+    "frequency": 9,
+    "step": 156
+  },
+  {
+    "pair": [
+      "国",
+      "内"
+    ],
+    "token": "国内",
+    "frequency": 9,
+    "step": 157
+  },
+  {
+    "pair": [
+      "提",
+      "升"
+    ],
+    "token": "提升",
+    "frequency": 9,
+    "step": 158
+  },
+  {
+    "pair": [
+      "周",
+      "期"
+    ],
+    "token": "周期",
+    "frequency": 9,
+    "step": 159
+  },
+  {
+    "pair": [
+      "中",
+      "国"
+    ],
+    "token": "中国",
+    "frequency": 9,
+    "step": 160
+  },
+  {
+    "pair": [
+      "璞泰",
+      "来"
+    ],
+    "token": "璞泰来",
+    "frequency": 9,
+    "step": 161
+  },
+  {
+    "pair": [
+      "集",
+      "团"
+    ],
+    "token": "集团",
+    "frequency": 9,
+    "step": 162
+  },
+  {
+    "pair": [
+      "材",
+      "料"
+    ],
+    "token": "材料",
+    "frequency": 9,
+    "step": 163
+  },
+  {
+    "pair": [
+      "联合",
+      "银行"
+    ],
+    "token": "联合银行",
+    "frequency": 9,
+    "step": 164
+  },
+  {
+    "pair": [
+      "罗",
+      "夫"
+    ],
+    "token": "罗夫",
+    "frequency": 8,
+    "step": 165
+  },
+  {
+    "pair": [
+      "俄",
+      "罗"
+    ],
+    "token": "俄罗",
+    "frequency": 8,
+    "step": 166
+  },
+  {
+    "pair": [
+      "俄罗",
+      "斯"
+    ],
+    "token": "俄罗斯",
+    "frequency": 8,
+    "step": 167
+  },
+  {
+    "pair": [
+      "人",
+      "士"
+    ],
+    "token": "人士",
+    "frequency": 8,
+    "step": 168
+  },
+  {
+    "pair": [
+      "领",
+      "域"
+    ],
+    "token": "领域",
+    "frequency": 8,
+    "step": 169
+  },
+  {
+    "pair": [
+      "法",
+      "国"
+    ],
+    "token": "法国",
+    "frequency": 8,
+    "step": 170
+  },
+  {
+    "pair": [
+      "基",
+      "本"
+    ],
+    "token": "基本",
+    "frequency": 8,
+    "step": 171
+  },
+  {
+    "pair": [
+      "战",
+      "事"
+    ],
+    "token": "战事",
+    "frequency": 8,
+    "step": 172
+  },
+  {
+    "pair": [
+      "中",
+      "的"
+    ],
+    "token": "中的",
+    "frequency": 8,
+    "step": 173
+  },
+  {
+    "pair": [
+      "报",
+      "道"
+    ],
+    "token": "报道",
+    "frequency": 8,
+    "step": 174
+  },
+  {
+    "pair": [
+      "攻",
+      "击"
+    ],
+    "token": "攻击",
+    "frequency": 8,
+    "step": 175
+  },
+  {
+    "pair": [
+      "美国",
+      "总"
+    ],
+    "token": "美国总",
+    "frequency": 8,
+    "step": 176
+  },
+  {
+    "pair": [
+      "所",
+      "有"
+    ],
+    "token": "所有",
+    "frequency": 8,
+    "step": 177
+  },
+  {
+    "pair": [
+      "无",
+      "法"
+    ],
+    "token": "无法",
+    "frequency": 8,
+    "step": 178
+  },
+  {
+    "pair": [
+      "记",
+      "者"
+    ],
+    "token": "记者",
+    "frequency": 8,
+    "step": 179
+  },
+  {
+    "pair": [
+      "迪",
+      "莫"
+    ],
+    "token": "迪莫",
+    "frequency": 8,
+    "step": 180
+  },
+  {
+    "pair": [
+      "迪莫",
+      "纳"
+    ],
+    "token": "迪莫纳",
+    "frequency": 8,
+    "step": 181
+  },
+  {
+    "pair": [
+      "保",
+      "持"
+    ],
+    "token": "保持",
+    "frequency": 8,
+    "step": 182
+  },
+  {
+    "pair": [
+      "针",
+      "对"
+    ],
+    "token": "针对",
+    "frequency": 8,
+    "step": 183
+  },
+  {
+    "pair": [
+      "已",
+      "经"
+    ],
+    "token": "已经",
+    "frequency": 8,
+    "step": 184
+  },
+  {
+    "pair": [
+      "完",
+      "全"
+    ],
+    "token": "完全",
+    "frequency": 8,
+    "step": 185
+  },
+  {
+    "pair": [
+      "的",
+      "是"
+    ],
+    "token": "的是",
+    "frequency": 8,
+    "step": 186
+  },
+  {
+    "pair": [
+      "历",
+      "史"
+    ],
+    "token": "历史",
+    "frequency": 8,
+    "step": 187
+  },
+  {
+    "pair": [
+      "美",
+      "元"
+    ],
+    "token": "美元",
+    "frequency": 8,
+    "step": 188
+  },
+  {
+    "pair": [
+      "基",
+      "础"
+    ],
+    "token": "基础",
+    "frequency": 8,
+    "step": 189
+  },
+  {
+    "pair": [
+      "独",
+      "立"
+    ],
+    "token": "独立",
+    "frequency": 8,
+    "step": 190
+  },
+  {
+    "pair": [
+      "印度",
+      "裔"
+    ],
+    "token": "印度裔",
+    "frequency": 8,
+    "step": 191
+  },
+  {
+    "pair": [
+      "来",
+      "看"
+    ],
+    "token": "来看",
+    "frequency": 8,
+    "step": 192
+  },
+  {
+    "pair": [
+      "调",
+      "整"
+    ],
+    "token": "调整",
+    "frequency": 8,
+    "step": 193
+  },
+  {
+    "pair": [
+      "美",
+      "联"
+    ],
+    "token": "美联",
+    "frequency": 8,
+    "step": 194
+  },
+  {
+    "pair": [
+      "美联",
+      "储"
+    ],
+    "token": "美联储",
+    "frequency": 8,
+    "step": 195
+  },
+  {
+    "pair": [
+      "碳",
+      "酸"
+    ],
+    "token": "碳酸",
+    "frequency": 8,
+    "step": 196
+  },
+  {
+    "pair": [
+      "碳酸",
+      "锂"
+    ],
+    "token": "碳酸锂",
+    "frequency": 8,
+    "step": 197
+  },
+  {
+    "pair": [
+      "的",
+      "核心"
+    ],
+    "token": "的核心",
+    "frequency": 8,
+    "step": 198
+  },
+  {
+    "pair": [
+      "转",
+      "型"
+    ],
+    "token": "转型",
+    "frequency": 8,
+    "step": 199
+  },
+  {
+    "pair": [
+      "成",
+      "品"
+    ],
+    "token": "成品",
+    "frequency": 8,
+    "step": 200
+  },
+  {
+    "pair": [
+      "成品",
+      "油"
+    ],
+    "token": "成品油",
+    "frequency": 8,
+    "step": 201
+  },
+  {
+    "pair": [
+      "电",
+      "池"
+    ],
+    "token": "电池",
+    "frequency": 8,
+    "step": 202
+  },
+  {
+    "pair": [
+      "光大银行",
+      "App"
+    ],
+    "token": "光大银行App",
+    "frequency": 8,
+    "step": 203
+  },
+  {
+    "pair": [
+      "数",
+      "字"
+    ],
+    "token": "数字",
+    "frequency": 8,
+    "step": 204
+  },
+  {
+    "pair": [
+      "甚",
+      "至"
+    ],
+    "token": "甚至",
+    "frequency": 7,
+    "step": 205
+  },
+  {
+    "pair": [
+      "需",
+      "要"
+    ],
+    "token": "需要",
+    "frequency": 7,
+    "step": 206
+  },
+  {
+    "pair": [
+      "之",
+      "一"
+    ],
+    "token": "之一",
+    "frequency": 7,
+    "step": 207
+  },
+  {
+    "pair": [
+      "局",
+      "势"
+    ],
+    "token": "局势",
+    "frequency": 7,
+    "step": 208
+  },
+  {
+    "pair": [
+      "的",
+      "军事"
+    ],
+    "token": "的军事",
+    "frequency": 7,
+    "step": 209
+  },
+  {
+    "pair": [
+      "美国",
+      "和"
+    ],
+    "token": "美国和",
+    "frequency": 7,
+    "step": 210
+  },
+  {
+    "pair": [
+      "美国和",
+      "以色列"
+    ],
+    "token": "美国和以色列",
+    "frequency": 7,
+    "step": 211
+  },
+  {
+    "pair": [
+      "防",
+      "空"
+    ],
+    "token": "防空",
+    "frequency": 7,
+    "step": 212
+  },
+  {
+    "pair": [
+      "当地",
+      "时间"
+    ],
+    "token": "当地时间",
+    "frequency": 7,
+    "step": 213
+  },
+  {
+    "pair": [
+      "发",
+      "表"
+    ],
+    "token": "发表",
+    "frequency": 7,
+    "step": 214
+  },
+  {
+    "pair": [
+      "外",
+      "交"
+    ],
+    "token": "外交",
+    "frequency": 7,
+    "step": 215
+  },
+  {
+    "pair": [
+      "决",
+      "定"
+    ],
+    "token": "决定",
+    "frequency": 7,
+    "step": 216
+  },
+  {
+    "pair": [
+      "此",
+      "前"
+    ],
+    "token": "此前",
+    "frequency": 7,
+    "step": 217
+  },
+  {
+    "pair": [
+      "包",
+      "括"
+    ],
+    "token": "包括",
+    "frequency": 7,
+    "step": 218
+  },
+  {
+    "pair": [
+      "此",
+      "次"
+    ],
+    "token": "此次",
+    "frequency": 7,
+    "step": 219
+  },
+  {
+    "pair": [
+      "美国总",
+      "统"
+    ],
+    "token": "美国总统",
+    "frequency": 7,
+    "step": 220
+  },
+  {
+    "pair": [
+      "此",
+      "外"
+    ],
+    "token": "此外",
+    "frequency": 7,
+    "step": 221
+  },
+  {
+    "pair": [
+      "位",
+      "于"
+    ],
+    "token": "位于",
+    "frequency": 7,
+    "step": 222
+  },
+  {
+    "pair": [
+      "面",
+      "临"
+    ],
+    "token": "面临",
+    "frequency": 7,
+    "step": 223
+  },
+  {
+    "pair": [
+      "以",
+      "来"
+    ],
+    "token": "以来",
+    "frequency": 7,
+    "step": 224
+  },
+  {
+    "pair": [
+      "平",
+      "台"
+    ],
+    "token": "平台",
+    "frequency": 7,
+    "step": 225
+  },
+  {
+    "pair": [
+      "的",
+      "一"
+    ],
+    "token": "的一",
+    "frequency": 7,
+    "step": 226
+  },
+  {
+    "pair": [
+      "因",
+      "为"
+    ],
+    "token": "因为",
+    "frequency": 7,
+    "step": 227
+  },
+  {
+    "pair": [
+      "价",
+      "值"
+    ],
+    "token": "价值",
+    "frequency": 7,
+    "step": 228
+  },
+  {
+    "pair": [
+      "战",
+      "略"
+    ],
+    "token": "战略",
+    "frequency": 7,
+    "step": 229
+  },
+  {
+    "pair": [
+      "这",
+      "种"
+    ],
+    "token": "这种",
+    "frequency": 7,
+    "step": 230
+  },
+  {
+    "pair": [
+      "明",
+      "确"
+    ],
+    "token": "明确",
+    "frequency": 7,
+    "step": 231
+  },
+  {
+    "pair": [
+      "升",
+      "级"
+    ],
+    "token": "升级",
+    "frequency": 7,
+    "step": 232
+  },
+  {
+    "pair": [
+      "关",
+      "系"
+    ],
+    "token": "关系",
+    "frequency": 7,
+    "step": 233
+  },
+  {
+    "pair": [
+      "原",
+      "因"
+    ],
+    "token": "原因",
+    "frequency": 7,
+    "step": 234
+  },
+  {
+    "pair": [
+      "责",
+      "任"
+    ],
+    "token": "责任",
+    "frequency": 7,
+    "step": 235
+  },
+  {
+    "pair": [
+      "试",
+      "图"
+    ],
+    "token": "试图",
+    "frequency": 7,
+    "step": 236
+  },
+  {
+    "pair": [
+      "研",
+      "发"
+    ],
+    "token": "研发",
+    "frequency": 7,
+    "step": 237
+  },
+  {
+    "pair": [
+      "最",
+      "新"
+    ],
+    "token": "最新",
+    "frequency": 7,
+    "step": 238
+  },
+  {
+    "pair": [
+      "根",
+      "据"
+    ],
+    "token": "根据",
+    "frequency": 7,
+    "step": 239
+  },
+  {
+    "pair": [
+      "重",
+      "大"
+    ],
+    "token": "重大",
+    "frequency": 7,
+    "step": 240
+  },
+  {
+    "pair": [
+      "人",
+      "的"
+    ],
+    "token": "人的",
+    "frequency": 7,
+    "step": 241
+  },
+  {
+    "pair": [
+      "信",
+      "息"
+    ],
+    "token": "信息",
+    "frequency": 7,
+    "step": 242
+  },
+  {
+    "pair": [
+      "实",
+      "际"
+    ],
+    "token": "实际",
+    "frequency": 7,
+    "step": 243
+  },
+  {
+    "pair": [
+      "资",
+      "本"
+    ],
+    "token": "资本",
+    "frequency": 7,
+    "step": 244
+  },
+  {
+    "pair": [
+      "预",
+      "期"
+    ],
+    "token": "预期",
+    "frequency": 7,
+    "step": 245
+  },
+  {
+    "pair": [
+      "机",
+      "构"
+    ],
+    "token": "机构",
+    "frequency": 7,
+    "step": 246
+  },
+  {
+    "pair": [
+      "路",
+      "径"
+    ],
+    "token": "路径",
+    "frequency": 7,
+    "step": 247
+  },
+  {
+    "pair": [
+      "产业",
+      "链"
+    ],
+    "token": "产业链",
+    "frequency": 7,
+    "step": 248
+  },
+  {
+    "pair": [
+      "股",
+      "股东"
+    ],
+    "token": "股股东",
+    "frequency": 7,
+    "step": 249
+  },
+  {
+    "pair": [
+      "功",
+      "能"
+    ],
+    "token": "功能",
+    "frequency": 7,
+    "step": 250
+  },
+  {
+    "pair": [
+      "说",
+      "明"
+    ],
+    "token": "说明",
+    "frequency": 7,
+    "step": 251
+  },
+  {
+    "pair": [
+      "体",
+      "验"
+    ],
+    "token": "体验",
+    "frequency": 7,
+    "step": 252
+  },
+  {
+    "pair": [
+      "使",
+      "用"
+    ],
+    "token": "使用",
+    "frequency": 6,
+    "step": 253
+  },
+  {
+    "pair": [
+      "行",
+      "的"
+    ],
+    "token": "行的",
+    "frequency": 6,
+    "step": 254
+  },
+  {
+    "pair": [
+      "核",
+      "电"
+    ],
+    "token": "核电",
+    "frequency": 6,
+    "step": 255
+  },
+  {
+    "pair": [
+      "公",
+      "告"
+    ],
+    "token": "公告",
+    "frequency": 6,
+    "step": 256
+  },
+  {
+    "pair": [
+      "强",
+      "调"
+    ],
+    "token": "强调",
+    "frequency": 6,
+    "step": 257
+  },
+  {
+    "pair": [
+      "海",
+      "军"
+    ],
+    "token": "海军",
+    "frequency": 6,
+    "step": 258
+  },
+  {
+    "pair": [
+      "外交",
+      "部"
+    ],
+    "token": "外交部",
+    "frequency": 6,
+    "step": 259
+  },
+  {
+    "pair": [
+      "考",
+      "虑"
+    ],
+    "token": "考虑",
+    "frequency": 6,
+    "step": 260
+  },
+  {
+    "pair": [
+      "增",
+      "兵"
+    ],
+    "token": "增兵",
+    "frequency": 6,
+    "step": 261
+  },
+  {
+    "pair": [
+      "方",
+      "案"
+    ],
+    "token": "方案",
+    "frequency": 6,
+    "step": 262
+  },
+  {
+    "pair": [
+      "发",
+      "动"
+    ],
+    "token": "发动",
+    "frequency": 6,
+    "step": 263
+  },
+  {
+    "pair": [
+      "基",
+      "金"
+    ],
+    "token": "基金",
+    "frequency": 6,
+    "step": 264
+  },
+  {
+    "pair": [
+      "1",
+      "6"
+    ],
+    "token": "16",
+    "frequency": 6,
+    "step": 265
+  },
+  {
+    "pair": [
+      "参",
+      "与"
+    ],
+    "token": "参与",
+    "frequency": 6,
+    "step": 266
+  },
+  {
+    "pair": [
+      "构",
+      "成"
+    ],
+    "token": "构成",
+    "frequency": 6,
+    "step": 267
+  },
+  {
+    "pair": [
+      "美国",
+      "将"
+    ],
+    "token": "美国将",
+    "frequency": 6,
+    "step": 268
+  },
+  {
+    "pair": [
+      "模",
+      "式"
+    ],
+    "token": "模式",
+    "frequency": 6,
+    "step": 269
+  },
+  {
+    "pair": [
+      "无",
+      "人"
+    ],
+    "token": "无人",
+    "frequency": 6,
+    "step": 270
+  },
+  {
+    "pair": [
+      "无人",
+      "机"
+    ],
+    "token": "无人机",
+    "frequency": 6,
+    "step": 271
+  },
+  {
+    "pair": [
+      "这",
+      "些"
+    ],
+    "token": "这些",
+    "frequency": 6,
+    "step": 272
+  },
+  {
+    "pair": [
+      "古",
+      "巴"
+    ],
+    "token": "古巴",
+    "frequency": 6,
+    "step": 273
+  },
+  {
+    "pair": [
+      "政",
+      "治"
+    ],
+    "token": "政治",
+    "frequency": 6,
+    "step": 274
+  },
+  {
+    "pair": [
+      "对",
+      "于"
+    ],
+    "token": "对于",
+    "frequency": 6,
+    "step": 275
+  },
+  {
+    "pair": [
+      "要",
+      "求"
+    ],
+    "token": "要求",
+    "frequency": 6,
+    "step": 276
+  },
+  {
+    "pair": [
+      "黎",
+      "巴"
+    ],
+    "token": "黎巴",
+    "frequency": 6,
+    "step": 277
+  },
+  {
+    "pair": [
+      "黎巴",
+      "嫩"
+    ],
+    "token": "黎巴嫩",
+    "frequency": 6,
+    "step": 278
+  },
+  {
+    "pair": [
+      "完",
+      "成"
+    ],
+    "token": "完成",
+    "frequency": 6,
+    "step": 279
+  },
+  {
+    "pair": [
+      "制",
+      "造"
+    ],
+    "token": "制造",
+    "frequency": 6,
+    "step": 280
+  },
+  {
+    "pair": [
+      "关",
+      "键"
+    ],
+    "token": "关键",
+    "frequency": 6,
+    "step": 281
+  },
+  {
+    "pair": [
+      "指",
+      "出"
+    ],
+    "token": "指出",
+    "frequency": 6,
+    "step": 282
+  },
+  {
+    "pair": [
+      "传",
+      "统"
+    ],
+    "token": "传统",
+    "frequency": 6,
+    "step": 283
+  },
+  {
+    "pair": [
+      "杜",
+      "罗夫"
+    ],
+    "token": "杜罗夫",
+    "frequency": 6,
+    "step": 284
+  },
+  {
+    "pair": [
+      "新",
+      "闻"
+    ],
+    "token": "新闻",
+    "frequency": 6,
+    "step": 285
+  },
+  {
+    "pair": [
+      "注",
+      "意"
+    ],
+    "token": "注意",
+    "frequency": 6,
+    "step": 286
+  },
+  {
+    "pair": [
+      "有限",
+      "公司"
+    ],
+    "token": "有限公司",
+    "frequency": 6,
+    "step": 287
+  },
+  {
+    "pair": [
+      "带",
+      "来的"
+    ],
+    "token": "带来的",
+    "frequency": 6,
+    "step": 288
+  },
+  {
+    "pair": [
+      "变",
+      "化"
+    ],
+    "token": "变化",
+    "frequency": 6,
+    "step": 289
+  },
+  {
+    "pair": [
+      "S",
+      "T"
+    ],
+    "token": "ST",
+    "frequency": 6,
+    "step": 290
+  },
+  {
+    "pair": [
+      "竞",
+      "争"
+    ],
+    "token": "竞争",
+    "frequency": 6,
+    "step": 291
+  },
+  {
+    "pair": [
+      "通",
+      "胀"
+    ],
+    "token": "通胀",
+    "frequency": 6,
+    "step": 292
+  },
+  {
+    "pair": [
+      "环",
+      "境"
+    ],
+    "token": "环境",
+    "frequency": 6,
+    "step": 293
+  },
+  {
+    "pair": [
+      "瑞",
+      "士"
+    ],
+    "token": "瑞士",
+    "frequency": 6,
+    "step": 294
+  },
+  {
+    "pair": [
+      "数",
+      "据"
+    ],
+    "token": "数据",
+    "frequency": 6,
+    "step": 295
+  },
+  {
+    "pair": [
+      "波",
+      "动"
+    ],
+    "token": "波动",
+    "frequency": 6,
+    "step": 296
+  },
+  {
+    "pair": [
+      "逻",
+      "辑"
+    ],
+    "token": "逻辑",
+    "frequency": 6,
+    "step": 297
+  },
+  {
+    "pair": [
+      "生",
+      "产"
+    ],
+    "token": "生产",
+    "frequency": 6,
+    "step": 298
+  },
+  {
+    "pair": [
+      "处",
+      "于"
+    ],
+    "token": "处于",
+    "frequency": 6,
+    "step": 299
+  },
+  {
+    "pair": [
+      "比",
+      "特"
+    ],
+    "token": "比特",
+    "frequency": 6,
+    "step": 300
+  },
+  {
+    "pair": [
+      "比特",
+      "币"
+    ],
+    "token": "比特币",
+    "frequency": 6,
+    "step": 301
+  },
+  {
+    "pair": [
+      "算",
+      "力"
+    ],
+    "token": "算力",
+    "frequency": 6,
+    "step": 302
+  },
+  {
+    "pair": [
+      "贸",
+      "易"
+    ],
+    "token": "贸易",
+    "frequency": 6,
+    "step": 303
+  },
+  {
+    "pair": [
+      "5",
+      "0"
+    ],
+    "token": "50",
+    "frequency": 6,
+    "step": 304
+  },
+  {
+    "pair": [
+      "总",
+      "是"
+    ],
+    "token": "总是",
+    "frequency": 6,
+    "step": 305
+  },
+  {
+    "pair": [
+      "人",
+      "类"
+    ],
+    "token": "人类",
+    "frequency": 6,
+    "step": 306
+  },
+  {
+    "pair": [
+      "消",
+      "费"
+    ],
+    "token": "消费",
+    "frequency": 6,
+    "step": 307
+  },
+  {
+    "pair": [
+      "新",
+      "进"
+    ],
+    "token": "新进",
+    "frequency": 6,
+    "step": 308
+  },
+  {
+    "pair": [
+      "流",
+      "通"
+    ],
+    "token": "流通",
+    "frequency": 6,
+    "step": 309
+  },
+  {
+    "pair": [
+      "负",
+      "极"
+    ],
+    "token": "负极",
+    "frequency": 6,
+    "step": 310
+  },
+  {
+    "pair": [
+      "去",
+      "年"
+    ],
+    "token": "去年",
+    "frequency": 6,
+    "step": 311
+  },
+  {
+    "pair": [
+      "发",
+      "行"
+    ],
+    "token": "发行",
+    "frequency": 6,
+    "step": 312
+  },
+  {
+    "pair": [
+      "农商",
+      "银行"
+    ],
+    "token": "农商银行",
+    "frequency": 6,
+    "step": 313
+  },
+  {
+    "pair": [
+      "优",
+      "化"
+    ],
+    "token": "优化",
+    "frequency": 6,
+    "step": 314
+  },
+  {
+    "pair": [
+      "交",
+      "互"
+    ],
+    "token": "交互",
+    "frequency": 6,
+    "step": 315
+  },
+  {
+    "pair": [
+      "查",
+      "询"
+    ],
+    "token": "查询",
+    "frequency": 6,
+    "step": 316
+  },
+  {
+    "pair": [
+      "存",
+      "款"
+    ],
+    "token": "存款",
+    "frequency": 6,
+    "step": 317
+  },
+  {
+    "pair": [
+      "利",
+      "益"
+    ],
+    "token": "利益",
+    "frequency": 5,
+    "step": 318
+  },
+  {
+    "pair": [
+      "任",
+      "何"
+    ],
+    "token": "任何",
+    "frequency": 5,
+    "step": 319
+  },
+  {
+    "pair": [
+      "协",
+      "议"
+    ],
+    "token": "协议",
+    "frequency": 5,
+    "step": 320
+  },
+  {
+    "pair": [
+      "现",
+      "在"
+    ],
+    "token": "现在",
+    "frequency": 5,
+    "step": 321
+  },
+  {
+    "pair": [
+      "看",
+      "到"
+    ],
+    "token": "看到",
+    "frequency": 5,
+    "step": 322
+  },
+  {
+    "pair": [
+      "核电",
+      "站"
+    ],
+    "token": "核电站",
+    "frequency": 5,
+    "step": 323
+  },
+  {
+    "pair": [
+      "造",
+      "成"
+    ],
+    "token": "造成",
+    "frequency": 5,
+    "step": 324
+  },
+  {
+    "pair": [
+      "3",
+      "5"
+    ],
+    "token": "35",
+    "frequency": 5,
+    "step": 325
+  },
+  {
+    "pair": [
+      "英",
+      "国"
+    ],
+    "token": "英国",
+    "frequency": 5,
+    "step": 326
+  },
+  {
+    "pair": [
+      "具",
+      "备"
+    ],
+    "token": "具备",
+    "frequency": 5,
+    "step": 327
+  },
+  {
+    "pair": [
+      "发",
+      "射"
+    ],
+    "token": "发射",
+    "frequency": 5,
+    "step": 328
+  },
+  {
+    "pair": [
+      "9",
+      "日"
+    ],
+    "token": "9日",
+    "frequency": 5,
+    "step": 329
+  },
+  {
+    "pair": [
+      "日",
+      "本"
+    ],
+    "token": "日本",
+    "frequency": 5,
+    "step": 330
+  },
+  {
+    "pair": [
+      "韩",
+      "国"
+    ],
+    "token": "韩国",
+    "frequency": 5,
+    "step": 331
+  },
+  {
+    "pair": [
+      "政",
+      "府"
+    ],
+    "token": "政府",
+    "frequency": 5,
+    "step": 332
+  },
+  {
+    "pair": [
+      "产",
+      "生"
+    ],
+    "token": "产生",
+    "frequency": 5,
+    "step": 333
+  },
+  {
+    "pair": [
+      "表",
+      "现"
+    ],
+    "token": "表现",
+    "frequency": 5,
+    "step": 334
+  },
+  {
+    "pair": [
+      "透",
+      "露"
+    ],
+    "token": "透露",
+    "frequency": 5,
+    "step": 335
+  },
+  {
+    "pair": [
+      "美国总统",
+      "特朗普"
+    ],
+    "token": "美国总统特朗普",
+    "frequency": 5,
+    "step": 336
+  },
+  {
+    "pair": [
+      "更",
+      "多"
+    ],
+    "token": "更多",
+    "frequency": 5,
+    "step": 337
+  },
+  {
+    "pair": [
+      "出",
+      "口"
+    ],
+    "token": "出口",
+    "frequency": 5,
+    "step": 338
+  },
+  {
+    "pair": [
+      "计",
+      "划"
+    ],
+    "token": "计划",
+    "frequency": 5,
+    "step": 339
+  },
+  {
+    "pair": [
+      "那",
+      "么"
+    ],
+    "token": "那么",
+    "frequency": 5,
+    "step": 340
+  },
+  {
+    "pair": [
+      "之",
+      "间"
+    ],
+    "token": "之间",
+    "frequency": 5,
+    "step": 341
+  },
+  {
+    "pair": [
+      "如",
+      "何"
+    ],
+    "token": "如何",
+    "frequency": 5,
+    "step": 342
+  },
+  {
+    "pair": [
+      "这",
+      "场"
+    ],
+    "token": "这场",
+    "frequency": 5,
+    "step": 343
+  },
+  {
+    "pair": [
+      "尽",
+      "管"
+    ],
+    "token": "尽管",
+    "frequency": 5,
+    "step": 344
+  },
+  {
+    "pair": [
+      "结",
+      "束"
+    ],
+    "token": "结束",
+    "frequency": 5,
+    "step": 345
+  },
+  {
+    "pair": [
+      "美国",
+      "在"
+    ],
+    "token": "美国在",
+    "frequency": 5,
+    "step": 346
+  },
+  {
+    "pair": [
+      "在",
+      "202"
+    ],
+    "token": "在202",
+    "frequency": 5,
+    "step": 347
+  },
+  {
+    "pair": [
+      "全",
+      "面"
+    ],
+    "token": "全面",
+    "frequency": 5,
+    "step": 348
+  },
+  {
+    "pair": [
+      "境",
+      "内"
+    ],
+    "token": "境内",
+    "frequency": 5,
+    "step": 349
+  },
+  {
+    "pair": [
+      "发",
+      "电"
+    ],
+    "token": "发电",
+    "frequency": 5,
+    "step": 350
+  },
+  {
+    "pair": [
+      "并",
+      "将"
+    ],
+    "token": "并将",
+    "frequency": 5,
+    "step": 351
+  },
+  {
+    "pair": [
+      "彻",
+      "底"
+    ],
+    "token": "彻底",
+    "frequency": 5,
+    "step": 352
+  },
+  {
+    "pair": [
+      "其",
+      "中"
+    ],
+    "token": "其中",
+    "frequency": 5,
+    "step": 353
+  },
+  {
+    "pair": [
+      "这",
+      "是"
+    ],
+    "token": "这是",
+    "frequency": 5,
+    "step": 354
+  },
+  {
+    "pair": [
+      "以色列",
+      "南部"
+    ],
+    "token": "以色列南部",
+    "frequency": 5,
+    "step": 355
+  },
+  {
+    "pair": [
+      "阿拉",
+      "德"
+    ],
+    "token": "阿拉德",
+    "frequency": 5,
+    "step": 356
+  },
+  {
+    "pair": [
+      "几",
+      "乎"
+    ],
+    "token": "几乎",
+    "frequency": 5,
+    "step": 357
+  },
+  {
+    "pair": [
+      "就",
+      "是"
+    ],
+    "token": "就是",
+    "frequency": 5,
+    "step": 358
+  },
+  {
+    "pair": [
+      "得",
+      "到"
+    ],
+    "token": "得到",
+    "frequency": 5,
+    "step": 359
+  },
+  {
+    "pair": [
+      "2",
+      "2"
+    ],
+    "token": "22",
+    "frequency": 5,
+    "step": 360
+  },
+  {
+    "pair": [
+      "了",
+      "一"
+    ],
+    "token": "了一",
+    "frequency": 5,
+    "step": 361
+  },
+  {
+    "pair": [
+      "事",
+      "件"
+    ],
+    "token": "事件",
+    "frequency": 5,
+    "step": 362
+  },
+  {
+    "pair": [
+      "意",
+      "味"
+    ],
+    "token": "意味",
+    "frequency": 5,
+    "step": 363
+  },
+  {
+    "pair": [
+      "意味",
+      "着"
+    ],
+    "token": "意味着",
+    "frequency": 5,
+    "step": 364
+  },
+  {
+    "pair": [
+      "进",
+      "入"
+    ],
+    "token": "进入",
+    "frequency": 5,
+    "step": 365
+  },
+  {
+    "pair": [
+      "定",
+      "的"
+    ],
+    "token": "定的",
+    "frequency": 5,
+    "step": 366
+  },
+  {
+    "pair": [
+      "威",
+      "胁"
+    ],
+    "token": "威胁",
+    "frequency": 5,
+    "step": 367
+  },
+  {
+    "pair": [
+      "革",
+      "命"
+    ],
+    "token": "革命",
+    "frequency": 5,
+    "step": 368
+  },
+  {
+    "pair": [
+      "革命",
+      "卫"
+    ],
+    "token": "革命卫",
+    "frequency": 5,
+    "step": 369
+  },
+  {
+    "pair": [
+      "革命卫",
+      "队"
+    ],
+    "token": "革命卫队",
+    "frequency": 5,
+    "step": 370
+  },
+  {
+    "pair": [
+      "声明",
+      "称"
+    ],
+    "token": "声明称",
+    "frequency": 5,
+    "step": 371
+  },
+  {
+    "pair": [
+      "空",
+      "军"
+    ],
+    "token": "空军",
+    "frequency": 5,
+    "step": 372
+  },
+  {
+    "pair": [
+      "总",
+      "理"
+    ],
+    "token": "总理",
+    "frequency": 5,
+    "step": 373
+  },
+  {
+    "pair": [
+      "各",
+      "国"
+    ],
+    "token": "各国",
+    "frequency": 5,
+    "step": 374
+  },
+  {
+    "pair": [
+      "逐",
+      "步"
+    ],
+    "token": "逐步",
+    "frequency": 5,
+    "step": 375
+  },
+  {
+    "pair": [
+      "中东",
+      "地缘"
+    ],
+    "token": "中东地缘",
+    "frequency": 5,
+    "step": 376
+  },
+  {
+    "pair": [
+      "推",
+      "动"
+    ],
+    "token": "推动",
+    "frequency": 5,
+    "step": 377
+  },
+  {
+    "pair": [
+      "在",
+      "21日"
+    ],
+    "token": "在21日",
+    "frequency": 5,
+    "step": 378
+  },
+  {
+    "pair": [
+      "用",
+      "于"
+    ],
+    "token": "用于",
+    "frequency": 5,
+    "step": 379
+  },
+  {
+    "pair": [
+      "军事",
+      "行动"
+    ],
+    "token": "军事行动",
+    "frequency": 5,
+    "step": 380
+  },
+  {
+    "pair": [
+      "不",
+      "再"
+    ],
+    "token": "不再",
+    "frequency": 5,
+    "step": 381
+  },
+  {
+    "pair": [
+      "遭",
+      "受"
+    ],
+    "token": "遭受",
+    "frequency": 5,
+    "step": 382
+  },
+  {
+    "pair": [
+      "承",
+      "担"
+    ],
+    "token": "承担",
+    "frequency": 5,
+    "step": 383
+  },
+  {
+    "pair": [
+      "付",
+      "出"
+    ],
+    "token": "付出",
+    "frequency": 5,
+    "step": 384
+  },
+  {
+    "pair": [
+      "补",
+      "充"
+    ],
+    "token": "补充",
+    "frequency": 5,
+    "step": 385
+  },
+  {
+    "pair": [
+      "水",
+      "平"
+    ],
+    "token": "水平",
+    "frequency": 5,
+    "step": 386
+  },
+  {
+    "pair": [
+      "项",
+      "目"
+    ],
+    "token": "项目",
+    "frequency": 5,
+    "step": 387
+  },
+  {
+    "pair": [
+      "船",
+      "舶"
+    ],
+    "token": "船舶",
+    "frequency": 5,
+    "step": 388
+  },
+  {
+    "pair": [
+      "其",
+      "他"
+    ],
+    "token": "其他",
+    "frequency": 5,
+    "step": 389
+  },
+  {
+    "pair": [
+      "然",
+      "而"
+    ],
+    "token": "然而",
+    "frequency": 5,
+    "step": 390
+  },
+  {
+    "pair": [
+      "进",
+      "展"
+    ],
+    "token": "进展",
+    "frequency": 5,
+    "step": 391
+  },
+  {
+    "pair": [
+      "募",
+      "集"
+    ],
+    "token": "募集",
+    "frequency": 5,
+    "step": 392
+  },
+  {
+    "pair": [
+      "募集",
+      "资金"
+    ],
+    "token": "募集资金",
+    "frequency": 5,
+    "step": 393
+  },
+  {
+    "pair": [
+      "基本",
+      "面"
+    ],
+    "token": "基本面",
+    "frequency": 5,
+    "step": 394
+  },
+  {
+    "pair": [
+      "市",
+      "值"
+    ],
+    "token": "市值",
+    "frequency": 5,
+    "step": 395
+  },
+  {
+    "pair": [
+      "降",
+      "息"
+    ],
+    "token": "降息",
+    "frequency": 5,
+    "step": 396
+  },
+  {
+    "pair": [
+      "支",
+      "撑"
+    ],
+    "token": "支撑",
+    "frequency": 5,
+    "step": 397
+  },
+  {
+    "pair": [
+      "第",
+      "一"
+    ],
+    "token": "第一",
+    "frequency": 5,
+    "step": 398
+  },
+  {
+    "pair": [
+      "增",
+      "长"
+    ],
+    "token": "增长",
+    "frequency": 5,
+    "step": 399
+  },
+  {
+    "pair": [
+      "资本",
+      "市场"
+    ],
+    "token": "资本市场",
+    "frequency": 5,
+    "step": 400
+  },
+  {
+    "pair": [
+      "空",
+      "间"
+    ],
+    "token": "空间",
+    "frequency": 5,
+    "step": 401
+  },
+  {
+    "pair": [
+      "的",
+      "影响"
+    ],
+    "token": "的影响",
+    "frequency": 5,
+    "step": 402
+  },
+  {
+    "pair": [
+      "者",
+      "的"
+    ],
+    "token": "者的",
+    "frequency": 5,
+    "step": 403
+  },
+  {
+    "pair": [
+      "压",
+      "力"
+    ],
+    "token": "压力",
+    "frequency": 5,
+    "step": 404
+  },
+  {
+    "pair": [
+      "集",
+      "中"
+    ],
+    "token": "集中",
+    "frequency": 5,
+    "step": 405
+  },
+  {
+    "pair": [
+      "虽",
+      "然"
+    ],
+    "token": "虽然",
+    "frequency": 5,
+    "step": 406
+  },
+  {
+    "pair": [
+      "A",
+      "I"
+    ],
+    "token": "AI",
+    "frequency": 5,
+    "step": 407
+  },
+  {
+    "pair": [
+      "幅",
+      "度"
+    ],
+    "token": "幅度",
+    "frequency": 5,
+    "step": 408
+  },
+  {
+    "pair": [
+      "电",
+      "子"
+    ],
+    "token": "电子",
+    "frequency": 5,
+    "step": 409
+  },
+  {
+    "pair": [
+      "3月",
+      "20日"
+    ],
+    "token": "3月20日",
+    "frequency": 5,
+    "step": 410
+  },
+  {
+    "pair": [
+      "里",
+      "海"
+    ],
+    "token": "里海",
+    "frequency": 5,
+    "step": 411
+  },
+  {
+    "pair": [
+      "用",
+      "户"
+    ],
+    "token": "用户",
+    "frequency": 5,
+    "step": 412
+  },
+  {
+    "pair": [
+      "机",
+      "器"
+    ],
+    "token": "机器",
+    "frequency": 5,
+    "step": 413
+  },
+  {
+    "pair": [
+      "机器",
+      "人"
+    ],
+    "token": "机器人",
+    "frequency": 5,
+    "step": 414
+  },
+  {
+    "pair": [
+      "统",
+      "计"
+    ],
+    "token": "统计",
+    "frequency": 5,
+    "step": 415
+  },
+  {
+    "pair": [
+      "在",
+      "短期"
+    ],
+    "token": "在短期",
+    "frequency": 5,
+    "step": 416
+  },
+  {
+    "pair": [
+      "但",
+      "是"
+    ],
+    "token": "但是",
+    "frequency": 5,
+    "step": 417
+  },
+  {
+    "pair": [
+      "技术",
+      "的"
+    ],
+    "token": "技术的",
+    "frequency": 5,
+    "step": 418
+  },
+  {
+    "pair": [
+      "试图",
+      "取"
+    ],
+    "token": "试图取",
+    "frequency": 5,
+    "step": 419
+  },
+  {
+    "pair": [
+      "试图取",
+      "代"
+    ],
+    "token": "试图取代",
+    "frequency": 5,
+    "step": 420
+  },
+  {
+    "pair": [
+      "搜",
+      "索"
+    ],
+    "token": "搜索",
+    "frequency": 5,
+    "step": 421
+  },
+  {
+    "pair": [
+      "汽",
+      "车"
+    ],
+    "token": "汽车",
+    "frequency": 5,
+    "step": 422
+  },
+  {
+    "pair": [
+      "手",
+      "机"
+    ],
+    "token": "手机",
+    "frequency": 5,
+    "step": 423
+  },
+  {
+    "pair": [
+      "芯",
+      "片"
+    ],
+    "token": "芯片",
+    "frequency": 5,
+    "step": 424
+  },
+  {
+    "pair": [
+      "的",
+      "品牌"
+    ],
+    "token": "的品牌",
+    "frequency": 5,
+    "step": 425
+  },
+  {
+    "pair": [
+      "雷",
+      "克"
+    ],
+    "token": "雷克",
+    "frequency": 5,
+    "step": 426
+  },
+  {
+    "pair": [
+      "雷克",
+      "沙"
+    ],
+    "token": "雷克沙",
+    "frequency": 5,
+    "step": 427
+  },
+  {
+    "pair": [
+      "营",
+      "收"
+    ],
+    "token": "营收",
+    "frequency": 5,
+    "step": 428
+  },
+  {
+    "pair": [
+      "大",
+      "流通"
+    ],
+    "token": "大流通",
+    "frequency": 5,
+    "step": 429
+  },
+  {
+    "pair": [
+      "大流通",
+      "股股东"
+    ],
+    "token": "大流通股股东",
+    "frequency": 5,
+    "step": 430
+  },
+  {
+    "pair": [
+      "负极",
+      "材料"
+    ],
+    "token": "负极材料",
+    "frequency": 5,
+    "step": 431
+  },
+  {
+    "pair": [
+      "南",
+      "钢"
+    ],
+    "token": "南钢",
+    "frequency": 5,
+    "step": 432
+  },
+  {
+    "pair": [
+      "南钢",
+      "股份"
+    ],
+    "token": "南钢股份",
+    "frequency": 5,
+    "step": 433
+  },
+  {
+    "pair": [
+      "装",
+      "备"
+    ],
+    "token": "装备",
+    "frequency": 5,
+    "step": 434
+  },
+  {
+    "pair": [
+      "港",
+      "股"
+    ],
+    "token": "港股",
+    "frequency": 5,
+    "step": 435
+  },
+  {
+    "pair": [
+      "互",
+      "动"
+    ],
+    "token": "互动",
+    "frequency": 5,
+    "step": 436
+  },
+  {
+    "pair": [
+      "统",
+      "一"
+    ],
+    "token": "统一",
+    "frequency": 5,
+    "step": 437
+  },
+  {
+    "pair": [
+      "负",
+      "债"
+    ],
+    "token": "负债",
+    "frequency": 5,
+    "step": 438
+  },
+  {
+    "pair": [
+      "组",
+      "建"
+    ],
+    "token": "组建",
+    "frequency": 5,
+    "step": 439
+  },
+  {
+    "pair": [
+      "农",
+      "信"
+    ],
+    "token": "农信",
+    "frequency": 5,
+    "step": 440
+  },
+  {
+    "pair": [
+      "流",
+      "程"
+    ],
+    "token": "流程",
+    "frequency": 5,
+    "step": 441
+  },
+  {
+    "pair": [
+      "领",
+      "导"
+    ],
+    "token": "领导",
+    "frequency": 4,
+    "step": 442
+  },
+  {
+    "pair": [
+      "建",
+      "立"
+    ],
+    "token": "建立",
+    "frequency": 4,
+    "step": 443
+  },
+  {
+    "pair": [
+      "主",
+      "导"
+    ],
+    "token": "主导",
+    "frequency": 4,
+    "step": 444
+  },
+  {
+    "pair": [
+      "高",
+      "于"
+    ],
+    "token": "高于",
+    "frequency": 4,
+    "step": 445
+  },
+  {
+    "pair": [
+      "合",
+      "作"
+    ],
+    "token": "合作",
+    "frequency": 4,
+    "step": 446
+  },
+  {
+    "pair": [
+      "布",
+      "什"
+    ],
+    "token": "布什",
+    "frequency": 4,
+    "step": 447
+  },
+  {
+    "pair": [
+      "布什",
+      "尔"
+    ],
+    "token": "布什尔",
+    "frequency": 4,
+    "step": 448
+  },
+  {
+    "pair": [
+      "布什尔",
+      "核电站"
+    ],
+    "token": "布什尔核电站",
+    "frequency": 4,
+    "step": 449
+  },
+  {
+    "pair": [
+      "当",
+      "日"
+    ],
+    "token": "当日",
+    "frequency": 4,
+    "step": 450
+  },
+  {
+    "pair": [
+      "遭",
+      "袭"
+    ],
+    "token": "遭袭",
+    "frequency": 4,
+    "step": 451
+  },
+  {
+    "pair": [
+      "消息",
+      "人士"
+    ],
+    "token": "消息人士",
+    "frequency": 4,
+    "step": 452
+  },
+  {
+    "pair": [
+      "公",
+      "开"
+    ],
+    "token": "公开",
+    "frequency": 4,
+    "step": 453
+  }
+]
